@@ -16,9 +16,9 @@ public record Sale(
     }
 
     // קונסטרקטור מותאם ליצירה ידנית
-    public Sale(int productId, double price_Sale, bool if_All_Customers,
-                DateTime date_Start_Sale, int count_Sale, DateTime? date_End_Sale = null)
-        : this(0, productId, price_Sale, if_All_Customers, date_Start_Sale, count_Sale, date_End_Sale)
-    {
-    }
+    //public Sale(int productId, double price_Sale, bool if_All_Customers,
+    //            DateTime date_Start_Sale, int count_Sale, DateTime? date_End_Sale = null)
+    //    : this(0, productId, price_Sale, if_All_Customers, date_Start_Sale, count_Sale, date_End_Sale)
+    //{
+    //}
 }

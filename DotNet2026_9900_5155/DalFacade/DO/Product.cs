@@ -18,14 +18,14 @@ public record Product
     {
 
     }
-    public Product(string product_Name, 
-    double price,
-    int count,
-    categoryProduct category)
-        : this(111, "", 0,0,categoryProduct.משחקי_חשיבה)
-    {
+    //public Product(string product_Name, 
+    //double price,
+    //int count,
+    //categoryProduct category)
+    //    : this(111, "", 0,0,categoryProduct.משחקי_חשיבה)
+    //{
 
-    }
+    //}
    
 
 }
