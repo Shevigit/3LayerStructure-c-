@@ -1,8 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "rtUuOX+j4VpC63OMWyP7g9MT1WXfJM/F7ZnuDLCYYR7ZGLXBjzpkjCzphHObA4NhLJRubLGMh0S4iG2y0pI1hg==",
+  "dgSpecHash": "OKsa5d569kE=",
   "success": true,
-  "projectFilePath": "C:\\Users\\This User\\Desktop\\C#.NET project\\‏‏c- - עותק\\DotNet2026_9900_5155\\DalList\\DalList.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "L:\\3LayerStructure-c-\\DotNet2026_9900_5155\\DalList\\DalList.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\מחשבים\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\7.0.20\\microsoft.windowsdesktop.app.ref.7.0.20.nupkg.sha512",
+    "C:\\Users\\מחשבים\\.nuget\\packages\\microsoft.netcore.app.ref\\7.0.20\\microsoft.netcore.app.ref.7.0.20.nupkg.sha512",
+    "C:\\Users\\מחשבים\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\7.0.20\\microsoft.aspnetcore.app.ref.7.0.20.nupkg.sha512"
+  ],
   "logs": []
 }

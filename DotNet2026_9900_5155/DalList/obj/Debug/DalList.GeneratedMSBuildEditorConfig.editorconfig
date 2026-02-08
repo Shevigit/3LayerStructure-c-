@@ -8,4 +8,6 @@ build_property.PlatformNeutralAssembly =
 build_property.EnforceExtendedAnalyzerRules = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = Dal
-build_property.ProjectDir = C:\Users\This User\Desktop\C#.NET project\‏‏c- - עותק\DotNet2026_9900_5155\DalList\
+build_property.ProjectDir = L:\3LayerStructure-c-\DotNet2026_9900_5155\DalList\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
