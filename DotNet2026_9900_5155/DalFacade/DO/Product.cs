@@ -14,7 +14,7 @@ public record Product
 
 
     ///הוא כותב את ה-productid תמיד 0
-    public Product() : this("", 0, 0, categoryProduct.משחקי_חשיבה)
+    public Product() : this( 0,"",0 ,0, categoryProduct.משחקי_חשיבה)
     {
 
     }
