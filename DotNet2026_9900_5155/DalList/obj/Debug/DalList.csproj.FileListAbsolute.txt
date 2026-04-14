@@ -1,0 +1,13 @@
+C:\Users\This User\Pictures\קורות חיים\ready\3LayerStructure-c-\DotNet2026_9900_5155\DalList\obj\Debug\DalList.csproj.AssemblyReference.cache
+C:\Users\This User\Pictures\קורות חיים\ready\3LayerStructure-c-\DotNet2026_9900_5155\DalList\obj\Debug\DalList.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\This User\Pictures\קורות חיים\ready\3LayerStructure-c-\DotNet2026_9900_5155\DalList\obj\Debug\DalList.AssemblyInfoInputs.cache
+C:\Users\This User\Pictures\קורות חיים\ready\3LayerStructure-c-\DotNet2026_9900_5155\DalList\obj\Debug\DalList.AssemblyInfo.cs
+C:\Users\This User\Pictures\קורות חיים\ready\3LayerStructure-c-\DotNet2026_9900_5155\DalList\obj\Debug\DalList.csproj.CoreCompileInputs.cache
+C:\Users\This User\Pictures\קורות חיים\ready\3LayerStructure-c-\DotNet2026_9900_5155\bin\DalList.deps.json
+C:\Users\This User\Pictures\קורות חיים\ready\3LayerStructure-c-\DotNet2026_9900_5155\bin\DalList.dll
+C:\Users\This User\Pictures\קורות חיים\ready\3LayerStructure-c-\DotNet2026_9900_5155\bin\DalList.pdb
+C:\Users\This User\Pictures\קורות חיים\ready\3LayerStructure-c-\DotNet2026_9900_5155\DalList\obj\Debug\DalList.csproj.CopyComplete
+C:\Users\This User\Pictures\קורות חיים\ready\3LayerStructure-c-\DotNet2026_9900_5155\DalList\obj\Debug\DalList.dll
+C:\Users\This User\Pictures\קורות חיים\ready\3LayerStructure-c-\DotNet2026_9900_5155\DalList\obj\Debug\refint\DalList.dll
+C:\Users\This User\Pictures\קורות חיים\ready\3LayerStructure-c-\DotNet2026_9900_5155\DalList\obj\Debug\DalList.pdb
+C:\Users\This User\Pictures\קורות חיים\ready\3LayerStructure-c-\DotNet2026_9900_5155\DalList\obj\Debug\ref\DalList.dll

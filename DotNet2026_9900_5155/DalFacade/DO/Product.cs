@@ -11,13 +11,28 @@ public record Product
     )
 
 {
-
-
-    ///הוא כותב את ה-productid תמיד 0
     public Product() : this("", 0, 0, categoryProduct.משחקי_חשיבה)
     {
 
     }
+    public Product(string product_Name,
+    double price,
+    int count,
+    categoryProduct category)
+        : this(111, "", 0, 0, categoryProduct.משחקי_חשיבה)
+    {
+
+    }
+    //public Product()
+    //{
+
+    //}
+
+    /////הוא כותב את ה-productid תמיד 0
+    //public Product() : this("", 0, 0, categoryProduct.משחקי_חשיבה)
+    //{
+
+    //}
     //public Product(string product_Name, 
     //double price,
     //int count,
@@ -26,6 +41,6 @@ public record Product
     //{
 
     //}
-   
+
 
 }

@@ -1,0 +1,16 @@
+C:\Users\This User\Pictures\קורות חיים\ready\3LayerStructure-c-\DotNet2026_9900_5155\DotNet2026_9900_5155\obj\Debug\DalTest.csproj.AssemblyReference.cache
+C:\Users\This User\Pictures\קורות חיים\ready\3LayerStructure-c-\DotNet2026_9900_5155\DotNet2026_9900_5155\obj\Debug\DalTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\This User\Pictures\קורות חיים\ready\3LayerStructure-c-\DotNet2026_9900_5155\DotNet2026_9900_5155\obj\Debug\DalTest.AssemblyInfoInputs.cache
+C:\Users\This User\Pictures\קורות חיים\ready\3LayerStructure-c-\DotNet2026_9900_5155\DotNet2026_9900_5155\obj\Debug\DalTest.AssemblyInfo.cs
+C:\Users\This User\Pictures\קורות חיים\ready\3LayerStructure-c-\DotNet2026_9900_5155\DotNet2026_9900_5155\obj\Debug\DalTest.csproj.CoreCompileInputs.cache
+C:\Users\This User\Pictures\קורות חיים\ready\3LayerStructure-c-\DotNet2026_9900_5155\bin\DalTest.exe
+C:\Users\This User\Pictures\קורות חיים\ready\3LayerStructure-c-\DotNet2026_9900_5155\bin\DalTest.deps.json
+C:\Users\This User\Pictures\קורות חיים\ready\3LayerStructure-c-\DotNet2026_9900_5155\bin\DalTest.runtimeconfig.json
+C:\Users\This User\Pictures\קורות חיים\ready\3LayerStructure-c-\DotNet2026_9900_5155\bin\DalTest.dll
+C:\Users\This User\Pictures\קורות חיים\ready\3LayerStructure-c-\DotNet2026_9900_5155\bin\DalTest.pdb
+C:\Users\This User\Pictures\קורות חיים\ready\3LayerStructure-c-\DotNet2026_9900_5155\DotNet2026_9900_5155\obj\Debug\DalTest.csproj.CopyComplete
+C:\Users\This User\Pictures\קורות חיים\ready\3LayerStructure-c-\DotNet2026_9900_5155\DotNet2026_9900_5155\obj\Debug\DalTest.dll
+C:\Users\This User\Pictures\קורות חיים\ready\3LayerStructure-c-\DotNet2026_9900_5155\DotNet2026_9900_5155\obj\Debug\refint\DalTest.dll
+C:\Users\This User\Pictures\קורות חיים\ready\3LayerStructure-c-\DotNet2026_9900_5155\DotNet2026_9900_5155\obj\Debug\DalTest.pdb
+C:\Users\This User\Pictures\קורות חיים\ready\3LayerStructure-c-\DotNet2026_9900_5155\DotNet2026_9900_5155\obj\Debug\DalTest.genruntimeconfig.cache
+C:\Users\This User\Pictures\קורות חיים\ready\3LayerStructure-c-\DotNet2026_9900_5155\DotNet2026_9900_5155\obj\Debug\ref\DalTest.dll
